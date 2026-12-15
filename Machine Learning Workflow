@@ -1,0 +1,7 @@
+Extract deployment logs from CI/CD pipelines
+Convert raw logs into structured datasets
+Engineer deployment-risk features
+Train a Random Forest classifier
+Evaluate model performance
+Generate deployment risk predictions
+Integrate predictions into GitHub Actions workflows
